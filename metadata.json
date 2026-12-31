@@ -1,0 +1,6 @@
+{
+  "name": "FoodCore – Harvest Kitchen & Grill",
+  "description": "Reusable multi-page restaurant website, digital menu, online ordering, table reservations, catering, and optional operations platform developed by Olivier De Pro Digital Marketing Agency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
